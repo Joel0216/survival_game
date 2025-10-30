@@ -1,0 +1,31 @@
+name: survival_game
+# pubspec.yaml
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # O la versión de tu SDK
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Motor de juegos 2D para Flutter
+  flame: ^1.13.0 # Revisa la versión más reciente si es necesario
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # DECLARACIÓN DE ASSETS
+  assets:
+    - assets/images/
+    - assets/images/characters/
+    - assets/images/zombies/
+    - assets/images/zombies/Zombie_1/
+    - assets/images/zombies/Zombie_2/
+    - assets/images/zombies/Zombie_3/
+    - assets/images/zombies/Zombie_4/
+    - assets/images/maps/
+    - assets/images/hud/
